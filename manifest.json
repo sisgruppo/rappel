@@ -1,0 +1,22 @@
+{
+    "name": "Messagerie / Rappels",
+    "short_name": "Rappels",
+    "description": "Application de messagerie et rappels PWA",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#0B132B",
+    "theme_color": "#0B132B",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
